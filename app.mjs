@@ -85,7 +85,9 @@ fn draw(shape_slider: Int) -> List(Path) {
   let home = city.berkeley
   let destinations = [
     city.london, city.tokyo, city.sydney, city.sao_paulo, city.cairo,
-    city.mumbai, city.new_york, city.reykjavik,
+    city.mumbai, city.new_york, city.reykjavik, city.honolulu, city.auckland,
+    city.singapore, city.beijing, city.moscow, city.johannesburg,
+    city.buenos_aires, city.mexico_city,
   ]
   list.flatten([
     continents(m),
